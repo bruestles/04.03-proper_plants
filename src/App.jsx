@@ -1,6 +1,6 @@
 import { useState } from "react";
 import PLANTS from "./data.js";
-import Selections from "./components/Store.jsx";
+import Selections from "./components/Cart.jsx";
 import Plants from "./components/Plants";
 
 export default function App() {
@@ -46,9 +46,13 @@ export default function App() {
   };
 
   return (
-    <>
-      <Plants plants={PLANTS} addPlants={addPlants} />
-      <Selections selections={selections} removePlants={removePlants} />
-    </>
+    <section className="store">
+      <div>
+        <Plants plants={PLANTS} addPlants={addPlants} />
+      </div>
+      <div>
+        <Selections selections={selections} removePlants={removePlants} />
+      </div>
+    </section>
   );
 }

@@ -1,4 +1,4 @@
-export default function Store({ selections, removePlants }) {
+export default function Cart({ selections, removePlants }) {
   return (
     <>
       <h2>Selections</h2>
@@ -9,7 +9,7 @@ export default function Store({ selections, removePlants }) {
         <>
           {selections.map((plant) => {
             return (
-              <div key={plant.id}>
+              <div className="cart-items" key={plant.id}>
                 <button
                   onClick={() => removePlants(plant)}
                   style={{ color: "red" }}
