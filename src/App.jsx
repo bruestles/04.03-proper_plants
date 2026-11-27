@@ -46,9 +46,9 @@ export default function App() {
   };
 
   return (
-    <>
+    <section>
       <Plants plants={PLANTS} addPlants={addPlants} />
       <Selections selections={selections} removePlants={removePlants} />
-    </>
+    </section>
   );
 }

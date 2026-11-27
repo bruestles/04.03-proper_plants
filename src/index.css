@@ -3,9 +3,10 @@
   flex-direction: column;
 }
 .store {
-  display: grid;
+  display: flex;
+  flex-direction:;
 }
 .plantemoji {
-  font-size: 100pt;
+  font-size: 40pt;
   border: 2ch;
 }
