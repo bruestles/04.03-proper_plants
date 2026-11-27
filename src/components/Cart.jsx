@@ -1,4 +1,4 @@
-export default function Cart({ selections, removePlants }) {
+export default function Cart({ selections, removePlants, addPlants }) {
   return (
     <>
       <h2>Selections</h2>
@@ -17,8 +17,15 @@ export default function Cart({ selections, removePlants }) {
                   -
                 </button>{" "}
                 <span>
-                  {plant.name}: {plant.quantity} selections
+                  <span className="cartemoji">{plant.image}</span> {plant.name}:{" "}
+                  {plant.quantity} selections{" "}
                 </span>
+                <button
+                  onClick={() => addPlants(plant)}
+                  style={{ color: "green" }}
+                >
+                  +
+                </button>
               </div>
             );
           })}
